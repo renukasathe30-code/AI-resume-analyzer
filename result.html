@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #43e97b, #38f9d7);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 400px;
+            margin: 80px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        p {
+            font-size: 16px;
+        }
+
+        .score {
+            font-size: 20px;
+            font-weight: bold;
+            color: green;
+        }
+
+        a {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            text-decoration: none;
+            color: blue;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>📊 Analysis Result</h2>
+
+    <p><b>Skills:</b> {{ skills }}</p>
+    <p><b>Missing Skills:</b> {{ missing_skills }}</p>
+    <p class="score">Score: {{ score }}/100</p>
+    <p><b>Recommended Job:</b> {{ jobs }}</p>
+
+    <a href="/">🔄 Analyze Another Resume</a>
+</div>
+
+</body>
+</html>
